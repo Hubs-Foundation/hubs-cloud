@@ -50,7 +50,7 @@ When running [`render_hcce.sh`](../render_hcce.sh), you can specify your registr
 
 **Other Codebases**
 
-- [Certbotbot](./certbotbot/Dockerfile)
+- [Certbotbot](https://github.com/Hubs-Foundation/certbotbot)
 - [Coturn](./coturn/Dockerfile)
 - [Postgres](./postgres/Dockerfile)
 - [Postgrest](./postgrest/Dockerfile)
